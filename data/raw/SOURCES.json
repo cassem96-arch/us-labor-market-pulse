@@ -1,0 +1,78 @@
+{
+  "source": "Federal Reserve Bank of St. Louis, FRED",
+  "download_pattern": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=<SERIES_ID>",
+  "series": [
+    {
+      "series_id": "UNRATE",
+      "name": "Unemployment Rate (U-3)",
+      "frequency": "Monthly, percent",
+      "url": "https://fred.stlouisfed.org/series/UNRATE",
+      "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE",
+      "pulled_at_ct": "2026-12-18 04:45 CT",
+      "first_observation": "1948-01-01",
+      "last_observation": "2026-11-01",
+      "rows": 947,
+      "sha256": "2e01edb288c3e74a52da35706133d763ec6b488b56d5edb51a0ef57fa01e7754"
+    },
+    {
+      "series_id": "U6RATE",
+      "name": "Broad Unemployment (U-6)",
+      "frequency": "Monthly, percent",
+      "url": "https://fred.stlouisfed.org/series/U6RATE",
+      "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=U6RATE",
+      "pulled_at_ct": "2026-12-18 04:45 CT",
+      "first_observation": "1994-01-01",
+      "last_observation": "2026-11-01",
+      "rows": 395,
+      "sha256": "3f58079f3a69b4fcae1238e444de160875b57e190595d57c3c2325db9ecfc626"
+    },
+    {
+      "series_id": "CIVPART",
+      "name": "Labor Force Participation Rate",
+      "frequency": "Monthly, percent",
+      "url": "https://fred.stlouisfed.org/series/CIVPART",
+      "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CIVPART",
+      "pulled_at_ct": "2026-12-18 04:45 CT",
+      "first_observation": "1948-01-01",
+      "last_observation": "2026-11-01",
+      "rows": 947,
+      "sha256": "0353c4c885d143699f95219e5f5b518199ec8d0eee9a50294c763b2787f14900"
+    },
+    {
+      "series_id": "PAYEMS",
+      "name": "Total Nonfarm Payrolls",
+      "frequency": "Monthly, thousands of persons",
+      "url": "https://fred.stlouisfed.org/series/PAYEMS",
+      "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PAYEMS",
+      "pulled_at_ct": "2026-12-18 04:45 CT",
+      "first_observation": "1939-01-01",
+      "last_observation": "2026-11-01",
+      "rows": 1055,
+      "sha256": "29bdd624081ff5b8fbe062c0ef67afc6107c523b4d42407e6f10f089d2b12ad1"
+    },
+    {
+      "series_id": "CES0500000003",
+      "name": "Average Hourly Earnings",
+      "frequency": "Monthly, dollars per hour",
+      "url": "https://fred.stlouisfed.org/series/CES0500000003",
+      "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CES0500000003",
+      "pulled_at_ct": "2026-12-18 04:45 CT",
+      "first_observation": "2006-03-01",
+      "last_observation": "2026-11-01",
+      "rows": 249,
+      "sha256": "dccaab6f68f81e8e8672895923759d3389204fc12c3d7dfc5ece73a8db47a270"
+    },
+    {
+      "series_id": "JTSJOL",
+      "name": "JOLTS Job Openings",
+      "frequency": "Monthly, thousands",
+      "url": "https://fred.stlouisfed.org/series/JTSJOL",
+      "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=JTSJOL",
+      "pulled_at_ct": "2026-12-18 04:45 CT",
+      "first_observation": "2000-12-01",
+      "last_observation": "2026-10-01",
+      "rows": 311,
+      "sha256": "18b1d53fc77699f467ba264d523341e7fdba196dfb2b1fb2aa324a7aa793cbbb"
+    }
+  ]
+}

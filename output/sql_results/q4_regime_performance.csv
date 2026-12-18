@@ -1,0 +1,19 @@
+series_id,series_name,regime,obs_count,avg_value,avg_change,avg_abs_change,unusual_moves
+CES0500000003,Average Hourly Earnings,Low,14,35.7436,0.003198,0.003198,11.0
+CES0500000003,Average Hourly Earnings,Medium,15,36.554,0.00297,0.00297,9.0
+CES0500000003,Average Hourly Earnings,High,5,36.968,0.002823,0.002823,3.0
+CIVPART,Labor Force Participation Rate,Low,14,62.3643,0.014286,0.085714,2.0
+CIVPART,Labor Force Participation Rate,Medium,15,62.2133,-0.053333,0.12,3.0
+CIVPART,Labor Force Participation Rate,High,5,62.38,0.0,0.08,0.0
+JTSJOL,JOLTS Job Openings,Low,14,7590.5,-0.010611,0.035209,1.0
+JTSJOL,JOLTS Job Openings,Medium,15,7271.8667,0.011973,0.033827,1.0
+JTSJOL,JOLTS Job Openings,High,5,6931.4,-0.019215,0.033724,0.0
+PAYEMS,Total Nonfarm Payrolls,Low,14,158046.6429,0.000686,0.000756,5.0
+PAYEMS,Total Nonfarm Payrolls,Medium,15,158475.4667,0.000437,0.000496,1.0
+PAYEMS,Total Nonfarm Payrolls,High,5,158454.6,-0.000247,0.000542,1.0
+U6RATE,Broad Unemployment (U-6),Low,14,7.55,-0.007143,0.078571,0.0
+U6RATE,Broad Unemployment (U-6),Medium,15,7.9133,0.046667,0.166667,2.0
+U6RATE,Broad Unemployment (U-6),High,5,8.24,0.02,0.22,1.0
+UNRATE,Unemployment Rate (U-3),Low,14,4.0071,-0.028571,0.085714,0.0
+UNRATE,Unemployment Rate (U-3),Medium,15,4.2467,0.033333,0.073333,1.0
+UNRATE,Unemployment Rate (U-3),High,5,4.42,0.04,0.08,0.0

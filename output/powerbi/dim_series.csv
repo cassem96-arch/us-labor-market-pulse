@@ -1,0 +1,7 @@
+series_id,series_name,unit,change_kind,frequency,is_primary,is_regime_indicator
+UNRATE,Unemployment Rate (U-3),%,diff,"Monthly, percent",True,True
+U6RATE,Broad Unemployment (U-6),%,diff,"Monthly, percent",False,False
+CIVPART,Labor Force Participation Rate,%,diff,"Monthly, percent",False,False
+PAYEMS,Total Nonfarm Payrolls,K,pct,"Monthly, thousands of persons",False,False
+CES0500000003,Average Hourly Earnings,$/hr,pct,"Monthly, dollars per hour",False,False
+JTSJOL,JOLTS Job Openings,K,pct,"Monthly, thousands",False,False

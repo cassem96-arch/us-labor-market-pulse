@@ -1,0 +1,19 @@
+series_id,series_name,year,total_unusual,up_flags,down_flags
+CES0500000003,Average Hourly Earnings,2024,10.0,10.0,0.0
+CES0500000003,Average Hourly Earnings,2025,7.0,7.0,0.0
+CES0500000003,Average Hourly Earnings,2026,6.0,6.0,0.0
+CIVPART,Labor Force Participation Rate,2024,1.0,0.0,1.0
+CIVPART,Labor Force Participation Rate,2025,1.0,0.0,1.0
+CIVPART,Labor Force Participation Rate,2026,3.0,1.0,2.0
+JTSJOL,JOLTS Job Openings,2024,1.0,0.0,1.0
+JTSJOL,JOLTS Job Openings,2025,0.0,0.0,0.0
+JTSJOL,JOLTS Job Openings,2026,1.0,1.0,0.0
+PAYEMS,Total Nonfarm Payrolls,2024,6.0,6.0,0.0
+PAYEMS,Total Nonfarm Payrolls,2025,1.0,0.0,1.0
+PAYEMS,Total Nonfarm Payrolls,2026,0.0,0.0,0.0
+U6RATE,Broad Unemployment (U-6),2024,1.0,1.0,0.0
+U6RATE,Broad Unemployment (U-6),2025,2.0,2.0,0.0
+U6RATE,Broad Unemployment (U-6),2026,0.0,0.0,0.0
+UNRATE,Unemployment Rate (U-3),2024,0.0,0.0,0.0
+UNRATE,Unemployment Rate (U-3),2025,1.0,1.0,0.0
+UNRATE,Unemployment Rate (U-3),2026,0.0,0.0,0.0

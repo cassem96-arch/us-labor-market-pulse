@@ -1,0 +1,11 @@
+date_str,series_id,series_name,value,period_change,move_direction,trend_state,regime,is_unusual
+2025-06-01,UNRATE,Unemployment Rate (U-3),4.1,-0.2,Down,Uptrend,Low,False
+2025-02-01,UNRATE,Unemployment Rate (U-3),4.2,0.2,Up,Downtrend,Medium,True
+2025-07-01,UNRATE,Unemployment Rate (U-3),4.3,0.2,Up,Uptrend,Medium,False
+2024-06-01,UNRATE,Unemployment Rate (U-3),4.1,0.2,Up,Uptrend,Low,False
+2024-02-01,UNRATE,Unemployment Rate (U-3),3.9,0.2,Up,Uptrend,Low,False
+2024-07-01,UNRATE,Unemployment Rate (U-3),4.2,0.1,Up,Uptrend,Medium,False
+2024-09-01,UNRATE,Unemployment Rate (U-3),4.1,-0.1,Down,Uptrend,Low,False
+2024-11-01,UNRATE,Unemployment Rate (U-3),4.2,0.1,Up,Downtrend,Medium,False
+2025-09-01,UNRATE,Unemployment Rate (U-3),4.4,0.1,Up,Uptrend,High,False
+2024-12-01,UNRATE,Unemployment Rate (U-3),4.1,-0.1,Down,Downtrend,Low,False

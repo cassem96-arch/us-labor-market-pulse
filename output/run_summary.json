@@ -1,0 +1,31 @@
+{
+  "cleaning": {
+    "frequency": "monthly",
+    "warmup_start": "2023-01-01",
+    "analysis_start": "2024-01-01",
+    "common_end_date": "2026-10-01",
+    "rows_loaded": 47,
+    "holiday_rows_dropped": 0,
+    "partial_rows_after_end_dropped": 1,
+    "leading_na_rows_dropped": 0,
+    "ffill_counts": {
+      "UNRATE": 1,
+      "U6RATE": 1,
+      "CIVPART": 1,
+      "PAYEMS": 0,
+      "CES0500000003": 0,
+      "JTSJOL": 0
+    },
+    "total_ffilled_cells": 3,
+    "rows_kept_with_warmup": 46,
+    "obs_in_window": 34,
+    "missing_values_remaining": 0
+  },
+  "regime_cuts": {
+    "regime_series": "UNRATE",
+    "regime_label": "Unemployment Rate",
+    "q33": 4.1,
+    "q67": 4.3
+  },
+  "primary_series": "UNRATE"
+}
